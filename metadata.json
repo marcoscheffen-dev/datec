@@ -1,0 +1,5 @@
+{
+  "name": "Datec Solution Showcase",
+  "description": "A presentation web application for Datec's AI-powered poultry inspection system, featuring computer vision analysis and real-time quality control dashboards.",
+  "requestFramePermissions": []
+}
